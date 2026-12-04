@@ -154,7 +154,7 @@ test.describe('인쇄', () => {
       await expect(element).toBeHidden();
     }
     await expect(page.locator('.profile__print-meta p').first()).toHaveText('웹 버전 0x1a84ff.github.io');
-    await expect(page.locator('.profile__print-meta')).toContainText('2026년 11월 25일 기준');
+    await expect(page.locator('.profile__print-meta')).toContainText('2026년 12월 4일 기준');
   });
 
   test('다크 모드에서도 흰 바탕으로 인쇄한다 (FR-13)', async ({ page }) => {

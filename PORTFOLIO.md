@@ -2,7 +2,7 @@
 
 ![이재훈 프로필 사진](public/images/profile-photo.jpg)
 
-Massimo Dutti 잠실에서 Fashion Advisor로 일하며 한국어와 영어로 고객을 응대했고, 상품 입출고와 진열, 포장과 발송을 맡았습니다. Zara에서는 Rebajas 시즌에 강남 매장 운영과 하남 스타필드 매장 판매를 보조했습니다. 그 전에는 소프트웨어 회사에서 Angular로 웹 화면을 만들고 QA를 맡았습니다. 지금은 두 경험을 묶어 Massimo Dutti 상품을 런웨이 룩과 비교하는 기능, 매장 온보딩과 개인 근무기록 기능을 만들고 있습니다. Massimo Dutti 매장에서 다시 고객을 맞고 매장 운영을 돕고 싶습니다.
+Massimo Dutti 잠실에서 Fashion Advisor로 일하며 한국어와 영어로 고객을 응대했고, 상품 입출고와 진열, 포장과 발송을 맡았습니다. Zara에서는 Rebajas 시즌에 강남 매장 운영과 하남 스타필드 매장 판매를 보조했습니다. 그 전에는 소프트웨어 회사에서 Angular로 웹 화면을 만들고 QA를 맡았습니다. 지금은 두 경험을 묶어 Massimo Dutti 상품을 런웨이 룩과 비교하는 기능, 매장 온보딩과 개인 근무기록 기능을 만들고 있습니다. 2026년 12월부터는 Massimo Dutti 하남 스타필드에서 Sales Assistant로 다시 고객을 맞고 있습니다.
 
 ## 경력
 
@@ -10,6 +10,7 @@ Massimo Dutti 잠실에서 Fashion Advisor로 일하며 한국어와 영어로 �
 
 | 근무처 | 기간 | 주요 업무 |
 | --- | --- | --- |
+| Massimo Dutti 하남 스타필드 · Sales Assistant | 2026.12–현재 |  |
 | Massimo Dutti 잠실 · Fashion Advisor | 2024.11–2025.02 | 한국어·영어 고객 응대, 상품 입출고와 진열, 포장 및 발송 |
 | Zara · Rebajas Season | 2023.12, 2024.06 | 강남 Operations Assistant(2023.12), 하남 스타필드 Sales Assistant(2024.06) |
 
@@ -17,7 +18,7 @@ Massimo Dutti 잠실에서 Fashion Advisor로 일하며 한국어와 영어로 �
 
 | 근무처 | 기간 | 주요 업무 |
 | --- | --- | --- |
-| Grand InterContinental Seoul Parnas · Banquet | 2025.03–현재 | 고객 응대, 와인·칵테일 등 호텔 식음료 서비스, 연회장 준비와 정리 |
+| Grand InterContinental Seoul Parnas · Banquet | 2025.03–2026.11 | 고객 응대, 와인·칵테일 등 호텔 식음료 서비스, 연회장 준비와 정리 |
 | Homeplus 강동 · 비전커뮤니케이션 | 2025.06–2025.12 | 창고 입출고와 상하차, 재고와 매장 관리, 고객 응대 |
 | 서울로열마리나 | 2024.07–2024.09 | 주류와 음료 제조, 매장 관리, 홀 서비스, 연회 준비 |
 

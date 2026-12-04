@@ -7,7 +7,7 @@ export const PORTFOLIO_EN: Portfolio = {
   ui: {
     pageTitle: 'Jason Parker Portfolio',
     description:
-      'Experience, skills, projects, and education of Jason Parker, a former Massimo Dutti Fashion Advisor with Angular frontend development experience.',
+      'Experience, skills, projects, and education of Jason Parker, a Massimo Dutti Sales Assistant with Angular frontend development experience.',
     ogLocale: 'en_US',
     skipLink: 'Skip to content',
     navLabel: 'Sections',
@@ -41,7 +41,7 @@ export const PORTFOLIO_EN: Portfolio = {
     mobileIntro: { title: 'Fashionable Engineer', detail: 'Korean & English customer service' },
     tagline: 'I have served customers at Massimo Dutti and Zara, and I use AI tools fluently at work.',
     summary:
-      'As a Fashion Advisor at Massimo Dutti Jamsil, I served customers in Korean and English and handled stock receiving, display, packing, and shipping. At Zara, I supported store operations in Gangnam and sales at Hanam Starfield during the Rebajas season. Before that, I built web interfaces with Angular and handled QA at a software company. Now I am combining both experiences to build a feature that compares Massimo Dutti products with runway looks, along with store onboarding and personal work log features. I would like to welcome customers at a Massimo Dutti store again and help run the store.',
+      'As a Fashion Advisor at Massimo Dutti Jamsil, I served customers in Korean and English and handled stock receiving, display, packing, and shipping. At Zara, I supported store operations in Gangnam and sales at Hanam Starfield during the Rebajas season. Before that, I built web interfaces with Angular and handled QA at a software company. Now I am combining both experiences to build a feature that compares Massimo Dutti products with runway looks, along with store onboarding and personal work log features. Since December 2026, I have been welcoming customers again as a Sales Assistant at Massimo Dutti Hanam Starfield.',
     links: [
       {
         kind: 'github',
@@ -61,6 +61,12 @@ export const PORTFOLIO_EN: Portfolio = {
       id: 'experience-fashion',
       title: 'ITX Korea',
       items: [
+        {
+          organization: 'Massimo Dutti Hanam Starfield',
+          role: 'Sales Assistant',
+          period: '2026.12–Present',
+          duties: [],
+        },
         {
           organization: 'Massimo Dutti Jamsil',
           role: 'Fashion Advisor',
@@ -86,7 +92,7 @@ export const PORTFOLIO_EN: Portfolio = {
         {
           organization: 'Grand InterContinental Seoul Parnas',
           role: 'Banquet',
-          period: '2025.03–Present',
+          period: '2025.03–2026.11',
           duties: [
             'Customer service',
             'Hotel food and beverage service, including wine and cocktails',
@@ -177,6 +183,6 @@ export const PORTFOLIO_EN: Portfolio = {
   resume: null,
   siteUrl: 'https://0x1a84.github.io/howto-portfolio/en/',
   repoUrl: 'https://github.com/0x1a84/howto-portfolio',
-  updatedAt: '2026-11-25',
+  updatedAt: '2026-12-04',
   navTitle: 'Portfolio',
 };
